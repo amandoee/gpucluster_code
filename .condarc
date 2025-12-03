@@ -1,0 +1,12 @@
+# This is a sample .condarc file, modified by CEF. 
+# Comment out lines for changes to take effect, and se also 
+#    https://conda.io/projects/conda/en/latest/user-guide/configuration/use-condarc.html
+
+#changeps1: true
+#env_prompt: '[{default_env}]'
+#allow_softlinks: true
+#always_softlink: true
+#channels:
+#  - defaults
+#  - conda-forge
+#  - pytorch

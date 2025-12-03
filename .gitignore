@@ -1,0 +1,7 @@
+venv/
+DATA/
+DATA1/
+__pycache__/
+.cache/
+.local/
+.vscode-server/
